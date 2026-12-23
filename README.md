@@ -1,6 +1,6 @@
 ###
 
-<h1 align="center">Senior Trading & Web Developer</h1>
+<h1 align="center">Senior Trader & Developer</h1>
 <hr/>
 
 
